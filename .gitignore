@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Holds each customer's Auth Token
+customers.json
+customers.json.tmp
+
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+.DS_Store
